@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Поехать вместе — TRIPDOC</title>
+    <meta name="description" content="Совместные поездки для врачей TRIPDOC: выбирайте путешествие с людьми, с которыми уже есть контакт.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#ceff72">
+    <link rel="canonical" href="./trips.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Поехать вместе — TRIPDOC">
+    <meta property="og:description" content="Поездки для врачей, в которые не страшно ехать одному.">
+    <meta property="og:image" content="./assets/img/community-1.webp">
+    <link rel="icon" href="./assets/img/favicon.png">
+    <link rel="stylesheet" href="./assets/css/fonts.css">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="site-header page-header">
+      <a class="logo" href="./index.html" aria-label="TRIPDOC на главную">TRIPDOC</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="./quizzes.html">Квизы</a>
+        <a href="./trips.html" aria-current="page">Поехать вместе</a>
+        <a href="./index.html#community">Комьюнити</a>
+        <a href="./index.html#about">О проекте</a>
+        <span class="nav-soon">Наш мерч <small>Coming soon</small></span>
+      </nav>
+      <a class="btn btn-primary header-cta" href="./quizzes.html">Выбрать квиз</a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="main" class="listing page-grid">
+      <div class="container">
+        <p class="breadcrumbs"><a href="./index.html">Главная</a> / Поехать вместе</p>
+        <section class="listing-hero" aria-labelledby="trip-page-title">
+          <h1 id="trip-page-title" class="spark-title blue">Поехать вместе</h1>
+        </section>
+        <div class="filters" aria-label="Фильтры">
+          <button class="chip is-active" type="button">Все</button>
+          <button class="chip chip-muted" type="button">Ближайшие</button>
+          <button class="chip chip-muted" type="button">Европа</button>
+          <button class="chip chip-muted" type="button">Азия</button>
+          <button class="chip chip-muted" type="button">Россия</button>
+        </div>
+        <section class="cards-grid trip-cards" aria-label="Список поездок">
+          <article class="event-card travel-card reveal" data-trip-id="quiksilver-surf-camp" data-trip-provider="onetwotrip-ready">
+            <h2>Серф-кэмп от QUIKSILVER SURF CAMP</h2>
+            <img src="./assets/img/community-1.webp" alt="Серферы идут к океану" loading="lazy">
+            <div class="travel-row">
+              <p><span>Дата:</span><br>5–15 июля</p>
+              <p class="price">238 000 ₽</p>
+            </div>
+            <button class="btn btn-primary" type="button" data-modal="trip-booking">Забронировать</button>
+            <button class="btn btn-outline" type="button" data-modal="trip-detail">Подробнее</button>
+          </article>
+          <article class="event-card travel-card reveal">
+            <h2>Серф-кэмп от QUIKSILVER SURF CAMP</h2>
+            <img src="./assets/img/community-1.webp" alt="Серферы идут к океану" loading="lazy">
+            <div class="travel-row">
+              <p><span>Дата:</span><br>5–15 июля</p>
+              <p class="price">238 000 ₽</p>
+            </div>
+            <button class="btn btn-primary" type="button" data-modal="trip-booking">Забронировать</button>
+            <button class="btn btn-outline" type="button" data-modal="trip-detail">Подробнее</button>
+          </article>
+        </section>
+        <button class="load-more" type="button">Загрузить еще</button>
+
+        <section class="travel-help reveal" aria-labelledby="help-title" data-provider="onetwotrip" data-integration="travel-search">
+          <div class="ticket-widget" data-ott-widget="travel-search" data-ott-mode="placeholder">
+            <img src="./assets/img/ticket-widget.webp" alt="" loading="lazy">
+            <div>
+              <h2 id="help-title">Найдите билеты и жильё<br>для совместной поездки.</h2>
+              <form class="search-bar" aria-label="Поиск билетов и жилья" data-ott-search>
+                <label>
+                  <span>Откуда</span>
+                  <input name="from" autocomplete="off" aria-label="Откуда">
+                </label>
+                <label>
+                  <span>Куда</span>
+                  <input name="to" autocomplete="off" aria-label="Куда">
+                </label>
+                <label>
+                  <span>Когда</span>
+                  <input name="date" autocomplete="off" aria-label="Когда">
+                </label>
+                <label>
+                  <span>1 пассажир, эконом</span>
+                  <input name="passengers" autocomplete="off" aria-label="Пассажиры и класс">
+                </label>
+                <button type="submit">Найти</button>
+              </form>
+            </div>
+          </div>
+          <div class="help-cards">
+            <article class="green"><h3>Договоритесь заранее</h3><p>Обсудите даты и рейс в чате — потом каждый покупает сам.</p></article>
+            <article><h3>Отель вместе</h3><p>Ищите отель рядом или в одном месте — так дешевле и веселее.</p></article>
+            <article class="dark"><h3>Поддержка OneTwoTrip</h3><p>Все вопросы по билетам и возвратам — напрямую в OneTwoTrip.</p></article>
+          </div>
+        </section>
+
+        <section class="listing-cta reveal">
+          <h2 class="spark-title blue">Ещё не знакомы с командой?</h2>
+          <p>Сначала познакомьтесь на квизе — потом будет с кем ехать.</p>
+          <a class="btn btn-primary" href="./quizzes.html">Выбрать квиз <span>↗</span></a>
+        </section>
+      </div>
+    </main>
+
+    <div class="modal" id="trip-detail" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="trip-detail-title">
+      <div class="modal-backdrop" data-close></div>
+      <article class="modal-panel trip-detail-panel">
+        <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="trip-detail-title">Серф-кэмп от QUIKSILVER SURF CAMP</h2>
+        <p><strong>Дата:</strong><br>5–15 июля</p>
+        <p><strong>Программа:</strong></p>
+        <ul>
+          <li>Трансфер из аэропорта и обратно</li>
+          <li>Проживание в серф-доме с видом на бухту</li>
+          <li>Завтраки, обеды, ужины</li>
+          <li>Горячий душ 24/7</li>
+          <li>Зона Wi‑Fi, коворкинг</li>
+        </ul>
+        <p><strong>Сёрфинг:</strong></p>
+        <ul>
+          <li>5 уроков серфинга</li>
+          <li>Прокат снаряжения для серфинга</li>
+          <li>Программа под уровень участника</li>
+        </ul>
+        <p class="price">от 238 000 ₽</p>
+        <button class="btn btn-primary" type="button" data-switch-modal="trip-booking">Забронировать</button>
+      </article>
+    </div>
+
+    <div class="modal" id="trip-booking" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="trip-booking-title">
+      <div class="modal-backdrop" data-close></div>
+      <article class="modal-panel modal-form">
+        <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="trip-booking-title">Бронирование</h2>
+        <p class="muted">Оставь контакт — мы всё подскажем и отправим детали.</p>
+        <form data-success="trip-success">
+          <label>Имя<input name="name" placeholder="Ваше имя" required></label>
+          <label>Номер телефона<input name="phone" placeholder="+7" required></label>
+          <label>Ник в Telegram/MAX<input name="telegram" placeholder="@tripdoc"></label>
+          <label>E-mail<input type="email" name="email" placeholder="TripDoc@mail.ru"></label>
+          <label class="check"><input type="checkbox" required> <span>Нажимая кнопку, соглашаюсь с условиями обработки персональных данных</span></label>
+          <button class="btn btn-primary" type="submit">Отправить</button>
+          <button class="btn btn-outline light" type="button" data-close>Отмена</button>
+        </form>
+      </article>
+    </div>
+
+    <div class="modal" id="trip-success" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="trip-success-title">
+      <div class="modal-backdrop" data-close></div>
+      <article class="modal-panel success-panel">
+        <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+        <div class="success-icon">✓</div>
+        <h2 id="trip-success-title">Заявка отправлена</h2>
+        <p>Мы получили твою заявку и скоро отправим все детали на указанную почту.</p>
+        <a class="btn btn-primary" href="./index.html">На главную</a>
+        <a class="btn btn-outline light" href="./trips.html">Смотреть другие поездки</a>
+      </article>
+    </div>
+
+    <footer class="site-footer compact-footer"></footer>
+    <script src="./script.js" defer></script>
+  </body>
+</html>

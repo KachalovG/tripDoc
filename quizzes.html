@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Квизы для врачей — TRIPDOC</title>
+    <meta name="description" content="Выберите вечер: квизы для врачей и людей, с которыми потом хочется поехать. Ближайшие встречи TRIPDOC.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#ceff72">
+    <link rel="canonical" href="./quizzes.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Квизы для врачей — TRIPDOC">
+    <meta property="og:description" content="Выберите свой вечер и приходите на квиз без неловкости.">
+    <meta property="og:image" content="./assets/img/hero-desktop.webp">
+    <link rel="icon" href="./assets/img/favicon.png">
+    <link rel="stylesheet" href="./assets/css/fonts.css">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="site-header page-header">
+      <a class="logo" href="./index.html" aria-label="TRIPDOC на главную">TRIPDOC</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="./quizzes.html" aria-current="page">Квизы</a>
+        <a href="./trips.html">Поехать вместе</a>
+        <a href="./index.html#community">Комьюнити</a>
+        <a href="./index.html#about">О проекте</a>
+        <span class="nav-soon">Наш мерч <small>Coming soon</small></span>
+      </nav>
+      <a class="btn btn-primary header-cta" href="./quizzes.html">Выбрать квиз</a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="main" class="listing page-grid">
+      <div class="container">
+        <p class="breadcrumbs"><a href="./index.html">Главная</a> / Квизы</p>
+        <section class="listing-hero" aria-labelledby="quiz-page-title">
+          <h1 id="quiz-page-title" class="spark-title blue">Выбери свой вечер</h1>
+          <p>Квизы для врачей — и <strong>люди,</strong><br>с которыми потом <strong>хочется поехать</strong></p>
+        </section>
+        <div class="filters" aria-label="Фильтры">
+          <button class="chip chip-muted" type="button">Все</button>
+          <button class="chip is-active" type="button">Ближайшие</button>
+        </div>
+        <section class="cards-grid quiz-grid" aria-label="Список квизов">
+          <article class="event-card ticket-card reveal">
+            <span class="seats">Осталось 3 места</span>
+            <h2>Мозг на паузу</h2>
+            <dl>
+              <dt>Дата:</dt><dd>23 апреля 2026 в 19:00</dd>
+              <dt>Место встречи:</dt><dd>г. Москва ул. Какая-то д. 3</dd>
+            </dl>
+            <p class="price">990 ₽</p>
+            <button class="btn btn-primary" type="button" data-modal="quiz-pay">Пойти на квиз <span>↗</span></button>
+            <button class="btn btn-outline" type="button" data-modal="quiz-detail">Подробнее</button>
+          </article>
+          <article class="event-card ticket-card reveal">
+            <span class="seats">Осталось 3 места</span>
+            <h2>Мозг на паузу</h2>
+            <dl>
+              <dt>Дата:</dt><dd>23 апреля 2026 в 19:00</dd>
+              <dt>Место встречи:</dt><dd>г. Москва ул. Какая-то д. 3</dd>
+            </dl>
+            <p class="price">990 ₽</p>
+            <button class="btn btn-primary" type="button" data-modal="quiz-pay">Пойти на квиз <span>↗</span></button>
+            <button class="btn btn-outline" type="button" data-modal="quiz-detail">Подробнее</button>
+          </article>
+          <article class="event-card ticket-card reveal">
+            <span class="seats">Осталось 3 места</span>
+            <h2>Мозг на паузу</h2>
+            <dl>
+              <dt>Дата:</dt><dd>23 апреля 2026 в 19:00</dd>
+              <dt>Место встречи:</dt><dd>г. Москва ул. Какая-то д. 3</dd>
+            </dl>
+            <p class="price">990 ₽</p>
+            <button class="btn btn-primary" type="button" data-modal="quiz-pay">Пойти на квиз <span>↗</span></button>
+            <button class="btn btn-outline" type="button" data-modal="quiz-detail">Подробнее</button>
+          </article>
+        </section>
+        <button class="load-more" type="button">Загрузить еще</button>
+      </div>
+    </main>
+
+    <div class="modal" id="quiz-detail" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="quiz-detail-title">
+      <div class="modal-backdrop" data-close></div>
+      <article class="modal-panel">
+        <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="quiz-detail-title">Квиз · Мозг на паузу</h2>
+        <dl class="modal-meta">
+          <dt>Дата:</dt><dd>23 апреля 2026 в 19:00</dd>
+          <dt>Место встречи:</dt><dd>г. Москва ул. Какая-то д. 3</dd>
+        </dl>
+        <p>Командная игра — прекрасный вариант для отдыха в компании единомышленников, который подарит новые яркие эмоции и знакомства. Вопросы могут касаться самых разных медицинских тем, больше того, пригодится может любая информация, которую вы встречали в своей жизни.</p>
+        <p class="price">990 руб</p>
+        <button class="btn btn-primary" type="button" data-switch-modal="quiz-pay">Пойти на квиз</button>
+      </article>
+    </div>
+
+    <div class="modal" id="quiz-pay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="quiz-pay-title">
+      <div class="modal-backdrop" data-close></div>
+      <article class="modal-panel modal-form">
+        <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="quiz-pay-title">Бронирование</h2>
+        <p class="muted">Ты в одном шаге от игры!</p>
+        <div class="mini-ticket">
+          <span>Осталось 3 места</span>
+          <strong>Квиз · Мозг на паузу</strong>
+          <small>23 апреля 2026 в 19:00 · г. Москва ул. Какая-то д. 3</small>
+          <b>990 ₽</b>
+        </div>
+        <form data-success="quiz-success">
+          <label>Имя<input name="name" placeholder="Ваше имя" required></label>
+          <label>Номер телефона<input name="phone" placeholder="+7" required></label>
+          <label>Ник в Telegram/MAX<input name="telegram" placeholder="@tripdoc"></label>
+          <label>E-mail<input type="email" name="email" placeholder="TripDoc@mail.ru"></label>
+          <label class="check"><input type="checkbox" required> <span>Нажимая кнопку, соглашаюсь с условиями обработки персональных данных</span></label>
+          <button class="btn btn-primary" type="submit">Оплатить</button>
+          <button class="btn btn-outline light" type="button" data-close>Отмена</button>
+        </form>
+      </article>
+    </div>
+
+    <div class="modal" id="quiz-success" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="quiz-success-title">
+      <div class="modal-backdrop" data-close></div>
+      <article class="modal-panel success-panel">
+        <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+        <div class="success-icon">✓</div>
+        <h2 id="quiz-success-title">Оплата прошла успешно!</h2>
+        <p>Мы записали тебя на квиз. Совсем скоро отправим детали и добавим в чат.</p>
+        <a class="btn btn-primary" href="./index.html">На главную</a>
+        <a class="btn btn-outline light" href="./quizzes.html">Смотреть другие квизы</a>
+      </article>
+    </div>
+
+    <footer class="site-footer compact-footer"></footer>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
